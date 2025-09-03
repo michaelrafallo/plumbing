@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bell Plumbing & Heating - Air Source Heat Pump Specialists</title>
+    <meta name="description" content="Bell Plumbing & Heating - Leading specialists in air source heat pumps, plumbing, and heating services across the UK. Professional installation and maintenance services.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'bell-yellow': '#ffef04',
+                        'bell-green': '#64a333',
+                        'bell-dark': '#000',
+                        'bell-blue': '#3B82F6'
+                    },
+                    fontFamily: {
+                        'sans': ['Poppins', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" type="text/css" href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+    <link rel="stylesheet" type="text/css" href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+</head>
+<body class="font-sans text-gray-800">
+    <!-- Top Bar -->
+    <div class="bg-white py-2 px-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center text-sm">
+            <div class="flex items-center space-x-2">
+                <img src="https://bell-plumbing.co.uk/wp-content/uploads/2018/11/bell-logo.png" alt="Bell Plumbing & Heating Logo" class="h-12 w-auto">
+            </div>
+            <div class="flex items-center space-x-4">
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-clock text-bell-green"></i>
+                    <span>08:00 - 17:00</span>
+                </div>
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-phone text-bell-green"></i>
+                    <span>01302 745500</span>
+                </div>
+                <div class="flex space-x-2">
+                    <a href="#" class="text-gray-600 hover:text-bell-green transition-colors"><i class="fab fa-facebook text-lg"></i></a>
+                    <a href="#" class="text-gray-600 hover:text-bell-green transition-colors"><i class="fab fa-instagram text-lg"></i></a>
+                    <a href="#" class="text-gray-600 hover:text-bell-green transition-colors"><i class="fab fa-twitter text-lg"></i></a>
+                    <a href="#" class="text-gray-600 hover:text-bell-green transition-colors"><i class="fas fa-envelope text-lg"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="bg-black shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="text-xl font-bold text-white">BELL Plumbing & Heating</div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex space-x-8">
+                    <a href="#home" class="text-white hover:text-bell-green font-medium transition-colors">HOME</a>
+                    <div class="relative group">
+                        <button class="text-white hover:text-bell-green font-medium transition-colors flex items-center">
+                            AIR SOURCE HEAT PUMPS
+                            <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                        </button>
+                        <div class="absolute top-full left-0 mt-2 w-64 bg-white shadow-lg rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+                            <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-50">Installation</a>
+                            <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-50">Servicing</a>
+                        </div>
+                    </div>
+                    <a href="#about" class="text-white hover:text-bell-green font-medium transition-colors">ABOUT US</a>
+                    <a href="#services" class="text-white hover:text-bell-green font-medium transition-colors">SERVICES</a>
+                    <a href="#charities" class="text-white hover:text-bell-green font-medium transition-colors">CHARITIES</a>
+                    <a href="#testimonials" class="text-white hover:text-bell-green font-medium transition-colors">TESTIMONIALS</a>
+                    <a href="#contact" class="text-white hover:text-bell-green font-medium transition-colors">CONTACT US</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <button class="lg:hidden text-white hover:text-bell-green">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative py-20 lg:py-32 overflow-hidden">
+        <!-- Background Image -->
+        <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('https://bell-plumbing.co.uk/wp-content/uploads/2023/11/air-source-banner-1.png');"></div>
+        <!-- Overlay for better text readability -->
+        <div class="absolute inset-0 bg-black/40"></div>
+        <!-- Additional gradient overlay for brand colors -->
+        <div class="absolute inset-0 bg-gradient-to-r from-bell-dark/60 via-bell-dark/40 to-transparent"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="text-center lg:text-left">
+                    <h1 class="text-4xl lg:text-6xl font-bold text-white mb-6 leading-tight">
+                        <span class="text-white">Air Source</span><br>
+                        <span class="text-white">Heat Pump</span><br>
+                        <span class="text-white">Specialist Installers</span>
+                    </h1>
+                    <p class="text-xl text-gray-200 mb-8 leading-relaxed">
+                        The future of home heating is here. Switch to energy-efficient air source heat pumps for a cleaner, greener, and more cost-effective solution.
+                    </p>
+
+                </div>
+                <div class="relative">
+                    <div class="bg-white/95 backdrop-blur-sm rounded-2xl shadow-2xl p-8 transform rotate-3 hover:rotate-0 transition-transform duration-500">
+                        <div class="text-center">
+                            <img src="https://bell-plumbing.co.uk/wp-content/uploads/2023/11/new-bell-logo-23-1-1400x440.png" alt="Bell Plumbing & Heating New Logo 2023" class="w-full h-auto mb-4">
+                        </div>
+                    </div>
+                    <div class="absolute -top-4 -right-4 w-32 h-32 bg-bell-yellow rounded-full opacity-30"></div>
+                    <div class="absolute -bottom-4 -left-4 w-24 h-24 bg-bell-blue rounded-full opacity-30"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Future of Heating Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold text-gray-900 mb-8">The Future of Home Heating</h2>
+            <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                Do you want to make a cleaner, greener choice for your home heating that is kind to your pocket as well as the planet? Then why not switch to an energy efficient <strong class="text-bell-green">Air Source Heat Pump</strong>, the smart choice for a cosy home and hot water when you need it.
+            </p>
+            <p class="text-lg text-gray-600 mb-10 leading-relaxed">
+                Heat pumps are a great alternative to traditional gas boilers. Heat pumps utilise the naturally occurring energy in the air around us to heat your home and water.
+            </p>
+                                     <button class="bg-bell-green hover:bg-green-800 text-white px-10 py-4 rounded-lg font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg">
+                Learn More About Air Source Heat Pumps
+            </button>
+        </div>
+    </section>
+
+    <!-- Welcome Section -->
+    <section id="about" class="py-20 relative overflow-hidden">
+        <!-- Background Image -->
+        <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('https://bell-plumbing.co.uk/wp-content/uploads/2019/03/back_tools_1.png');"></div>
+        <!-- Dark Overlay for text readability -->
+        <div class="absolute inset-0 bg-black/90"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 relative z-10">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-white mb-6">Welcome to Bell Plumbing and Heating</h2>
+                <p class="text-xl text-white/90 max-w-4xl mx-auto leading-relaxed">
+                    <strong>Bell Plumbing & Heating Ltd</strong> specialise in large Construction projects working with many of the Major Construction Companies in the UK working alongside our Sister company Bell Electrical Ltd. We offer main contractors full Mechanical & Electrical Packages together we employ circa 50 staff and encourage apprenticeships year on year bringing young people into the industry.
+                </p>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                                 <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 border-t-4 border-black">
+                     <div class="flex items-center justify-center mb-6 mx-auto">
+                         <img src="https://bell-plumbing.co.uk/wp-content/uploads/2018/11/boiler_icon4.png" alt="Boiler Icon" class="w-20 h-20">
+                     </div>
+                     <h3 class="text-xl font-bold text-gray-900 mb-4 text-center">BOILER SERVICES</h3>
+                     <p class="text-gray-600 text-center">Professional boiler installation, repair, and maintenance services</p>
+                 </div>
+
+                                 <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 border-t-4 border-black">
+                     <div class="flex items-center justify-center mb-6 mx-auto">
+                         <img src="https://bell-plumbing.co.uk/wp-content/uploads/2018/11/pipes_icon2.png" alt="Plumbing Icon" class="w-20 h-20">
+                     </div>
+                     <h3 class="text-xl font-bold text-gray-900 mb-4 text-center">PLUMBING SERVICES</h3>
+                     <p class="text-gray-600 text-center">Complete plumbing solutions for residential and commercial properties</p>
+                 </div>
+
+                                 <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 border-t-4 border-black">
+                     <div class="flex items-center justify-center mb-6 mx-auto">
+                         <img src="https://bell-plumbing.co.uk/wp-content/uploads/2018/11/callout_icon4.png" alt="Callout Icon" class="w-20 h-20">
+                     </div>
+                     <h3 class="text-xl font-bold text-gray-900 mb-4 text-center">CALLOUT SERVICES</h3>
+                     <p class="text-gray-600 text-center">24/7 emergency callout services for urgent plumbing issues</p>
+                 </div>
+
+                                 <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 border-t-4 border-black">
+                     <div class="flex items-center justify-center mb-6 mx-auto">
+                         <img src="https://bell-plumbing.co.uk/wp-content/uploads/2018/11/heating_icon.png" alt="Heating Icon" class="w-20 h-20">
+                     </div>
+                     <h3 class="text-xl font-bold text-gray-900 mb-4 text-center">HEATING SERVICES</h3>
+                     <p class="text-gray-600 text-center">Comprehensive heating system design and installation</p>
+                 </div>
+
+                                 <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 border-t-4 border-black">
+                     <div class="flex items-center justify-center mb-6 mx-auto">
+                         <img src="https://bell-plumbing.co.uk/wp-content/uploads/2018/11/floor_icon.png" alt="Electrical Icon" class="w-20 h-20">
+                     </div>
+                     <h3 class="text-xl font-bold text-gray-900 mb-4 text-center">ELECTRICAL SERVICES</h3>
+                     <p class="text-gray-600 text-center">Full electrical services through our sister company</p>
+                 </div>
+
+                                 <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 border-t-4 border-black">
+                     <div class="flex items-center justify-center mb-6 mx-auto">
+                         <img src="https://bell-plumbing.co.uk/wp-content/uploads/2018/11/toilet_icon.png" alt="Installation Icon" class="w-20 h-20">
+                     </div>
+                     <h3 class="text-xl font-bold text-gray-900 mb-4 text-center">INSTALLATION SERVICES</h3>
+                     <p class="text-gray-600 text-center">Professional installation of all plumbing and heating systems</p>
+                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Homeowners Section -->
+    <section class="pt-20 pb-10 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="relative">
+                    <img src="https://bell-plumbing.co.uk/wp-content/uploads/2019/08/cosy-homeimage-2.png" alt="Cosy Home" class="w-full h-auto rounded-2xl shadow-2xl">
+                </div>
+                <div>
+                    <h2 class="text-4xl font-bold text-gray-900 mb-8">EVERYTHING FOR HOMEOWNERS</h2>
+                    <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                        We currently work for many of the major house builders in the UK such as David Wilson Homes, Barratts, Persimmon Homes & Strata Homes, Harron Homes & Redrow Homes, as well as social housing schemes for Lovell, Kier Keep-moat, Robert Woodhead.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        We can also carry out a number of renewable energy installations to assist our clients in reaching relevant codes for sustainable homes.
+                    </p>
+                    <button class="bg-bell-green hover:bg-green-800 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg">
+                        Boiler Servicing Options
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Homebuilders Choice Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold text-gray-900 mb-8">THE HOMEBUILDERS CHOICE</h2>
+                    <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                        We currently work for many of the major house builders in the UK such as David Wilson Homes, Barratts, Persimmon Homes & Strata Homes, Harron Homes & Redrow Homes, as well as social housing schemes for Lovell, Kier Keep-moat, Robert Woodhead.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        Our clients choose us because we offer a full M&E package from Design to Installation and are capable of carrying out very large schemes in excess of 250 homes per site.
+                    </p>
+                </div>
+                <div class="relative">
+                    <img src="https://bell-plumbing.co.uk/wp-content/uploads/2018/11/homes_back.png" alt="Homebuilders Choice" class="w-full h-auto rounded-2xl shadow-2xl">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Safe Hands Section -->
+    <section class="py-20 bg-gradient-to-r from-black to-gray-800 text-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="relative">
+                    <div>
+                        <div class="text-center">
+                                                         <div class="grid grid-cols-2 gap-4">
+                                 <div class="bg-white/20 rounded-lg p-4 text-center">
+                                     <img src="https://bell-plumbing.co.uk/wp-content/uploads/2018/11/logo_chas-280x280.png" alt="CHAS Accreditation">
+                                 </div>
+                                 <div class="bg-white/20 rounded-lg p-4 text-center">
+                                     <img src="https://bell-plumbing.co.uk/wp-content/uploads/2018/11/logo_smas-280x280.png" alt="SMAS Accreditation">
+                                 </div>
+                                 <div class="bg-white/20 rounded-lg p-4 text-center">
+                                     <img src="https://bell-plumbing.co.uk/wp-content/uploads/2019/03/gas_logo-280x280.png" alt="Gas Safe Accreditation">
+                                 </div>
+                                 <div class="bg-white/20 rounded-lg p-4 text-center">
+                                     <img src="https://bell-plumbing.co.uk/wp-content/uploads/2019/03/polypie_logo-280x280.png" alt="Polypipe Accreditation">
+                                 </div>
+                             </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h2 class="text-4xl font-bold mb-8">YOU'RE IN SAFE HANDS</h2>
+                    <p class="text-xl mb-8 leading-relaxed">
+                        We pride ourselves on Health & Safety and have several Supervisors and Managers running our sites and 2 separate customer care departments, both Companies are CHAS & SMAS Registered.
+                    </p>
+                    <p class="text-lg mb-8 leading-relaxed">
+                        Our charities include Blue Bell wood, Guide dogs for the blind, Be more Bailey, little hiccups which we aim to raise more money year on year via our Charity golf days and other events.
+                    </p>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <style>
+    .slick-list {
+        overflow: hidden;
+        padding: 30px 0 !important;
+    }
+    
+    .slick-track {
+        display: flex;
+        align-items: stretch;
+    }
+    
+    .testimonial-slide {
+        height: auto;
+    }
+    
+    .testimonial-slide > div {
+        height: 100%;
+    }
+    </style>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-gray-50">
+        <div class="w-full px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-6">What Our Clients Say</h2>
+                <p class="text-xl text-gray-600">Don't just take our word for it - hear from our satisfied customers</p>
+            </div>
+
+            <div class="testimonials-carousel">
+                <div class="testimonial-slide">
+                    <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 mx-4">
+                        <div class="flex items-center mb-4">
+                            <div class="flex space-x-1 text-yellow-600">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 mb-6 italic">"Great Service! What an amazing company! From the first contact to the final installation of our full heating system, we were amazed at how professional and thorough the team were."</p>
+                        <div class="flex items-center">
+                            <div>
+                                <div class="font-semibold text-gray-900">L.A.</div>
+                                <div class="text-sm text-gray-500">Facebook</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-slide">
+                    <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 mx-4">
+                        <div class="flex items-center mb-4">
+                            <div class="flex space-x-1 text-yellow-600">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 mb-6 italic">"Wouldn't hesitate to recommend them! We have worked with Bell Plumbing & Heating for over 5 years now. Their service, attention to detail and client focus has meant that choosing them is an easy decision."</p>
+                        <div class="flex items-center">
+                            <div>
+                                <div class="font-semibold text-gray-900">Chris Tutin</div>
+                                <div class="text-sm text-gray-500">Woodhead Group</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-slide">
+                    <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 mx-4">
+                        <div class="flex items-center mb-4">
+                            <div class="flex space-x-1 text-yellow-600">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 mb-6 italic">"Great Company! Bell Plumbing and Heating, what a great company! Always reliable and work to a high standard."</p>
+                        <div class="flex items-center">
+                            <div>
+                                <div class="font-semibold text-gray-900">P.P.</div>
+                                <div class="text-sm text-gray-500">Purchasing Manager</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-slide">
+                    <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 mx-4">
+                        <div class="flex items-center mb-4">
+                            <div class="flex space-x-1 text-yellow-600">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 mb-6 italic">"Outstanding workmanship and attention to detail. The team at Bell Plumbing & Heating transformed our heating system completely. Highly recommend their services!"</p>
+                        <div class="flex items-center">
+                            <div>
+                                <div class="font-semibold text-gray-900">Sarah Mitchell</div>
+                                <div class="text-sm text-gray-500">Homeowner</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-slide">
+                    <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 mx-4">
+                        <div class="flex items-center mb-4">
+                            <div class="flex space-x-1 text-yellow-600">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 mb-6 italic">"Professional, reliable, and excellent value for money. Bell Plumbing & Heating delivered our air source heat pump installation on time and within budget."</p>
+                        <div class="flex items-center">
+                            <div>
+                                <div class="font-semibold text-gray-900">Michael Thompson</div>
+                                <div class="text-sm text-gray-500">Property Developer</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-slide">
+                    <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 mx-4">
+                        <div class="flex items-center mb-4">
+                            <div class="flex space-x-1 text-yellow-600">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 mb-6 italic">"The customer service is exceptional. From initial consultation to final testing, every step was handled professionally. Our new heating system is working perfectly!"</p>
+                        <div class="flex items-center">
+                            <div>
+                                <div class="font-semibold text-gray-900">Robert Davies</div>
+                                <div class="text-sm text-gray-500">Business Owner</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+                          <div class="text-center mt-12">
+                  <button class="bg-bell-green hover:bg-green-800 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300 transform hover:scale-105 shadow-lg">
+                      See All Our Reviews
+                  </button>
+              </div>
+        </div>
+    </section>
+
+    <!-- Services Grid Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="w-full px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-6">Our Comprehensive Services</h2>
+                <p class="text-xl text-gray-600">From design to installation, we provide complete solutions for all your plumbing and heating needs</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
+                <div class="group relative overflow-hidden rounded-xl shadow-lg hover:shadow-2xl transition-all duration-500">
+                    <div class="absolute inset-0 bg-black/60 z-10"></div>
+                    <div class="h-64 bg-cover bg-center" style="background-image: url('https://bell-plumbing.co.uk/wp-content/uploads/2019/03/bottom_pic_7.png');"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-6 z-20">
+                        <h3 class="text-2xl font-bold text-white mb-2">PLUMBING SERVICES</h3>
+                        <p class="text-white/90">Complete plumbing solutions for residential and commercial properties</p>
+                    </div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-xl shadow-lg hover:shadow-2xl transition-all duration-500">
+                    <div class="absolute inset-0 bg-black/60 z-10"></div>
+                    <div class="h-64 bg-cover bg-center" style="background-image: url('https://bell-plumbing.co.uk/wp-content/uploads/2019/03/bottom_pic_9.png');"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-6 z-20">
+                        <h3 class="text-2xl font-bold text-white mb-2">REPAIR SERVICES</h3>
+                        <p class="text-white/90">Fast and reliable repair services for all plumbing and heating systems</p>
+                    </div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-xl shadow-lg hover:shadow-2xl transition-all duration-500">
+                    <div class="absolute inset-0 bg-black/60 z-10"></div>
+                    <div class="h-64 bg-cover bg-center" style="background-image: url('https://bell-plumbing.co.uk/wp-content/uploads/2019/03/bottom_pic_6.png');"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-6 z-20">
+                        <h3 class="text-2xl font-bold text-white mb-2">DESIGN SERVICES</h3>
+                        <p class="text-white/90">Professional design and planning for optimal system performance</p>
+                    </div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-xl shadow-lg hover:shadow-2xl transition-all duration-500">
+                    <div class="absolute inset-0 bg-black/60 z-10"></div>
+                    <div class="h-64 bg-cover bg-center" style="background-image: url('https://bell-plumbing.co.uk/wp-content/uploads/2019/03/bottom_pic_10.png');"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-6 z-20">
+                        <h3 class="text-2xl font-bold text-white mb-2">INSTALLATION SERVICES</h3>
+                        <p class="text-white/90">Professional installation with attention to detail and quality</p>
+                    </div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-xl shadow-lg hover:shadow-2xl transition-all duration-500">
+                    <div class="absolute inset-0 bg-black/60 z-10"></div>
+                    <div class="h-64 bg-cover bg-center" style="background-image: url('https://bell-plumbing.co.uk/wp-content/uploads/2019/03/bottom_pic_8.png');"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-6 z-20">
+                        <h3 class="text-2xl font-bold text-white mb-2">UNDERFLOOR HEATING</h3>
+                        <p class="text-white/90">Efficient and comfortable underfloor heating solutions</p>
+                    </div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-xl shadow-lg hover:shadow-2xl transition-all duration-500">
+                    <div class="absolute inset-0 bg-black/60 z-10"></div>
+                    <div class="h-64 bg-cover bg-center" style="background-image: url('https://bell-plumbing.co.uk/wp-content/uploads/2019/03/bottom_pic_11.png');"></div>
+                    <div class="absolute bottom-0 left-0 right-0 p-6 z-20">
+                        <h3 class="text-2xl font-bold text-white mb-2">BOILER SERVICING</h3>
+                        <p class="text-white/90">Regular maintenance and servicing to ensure optimal performance</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-bell-green to-green-600 text-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-6">Ready to Upgrade Your Heating System?</h2>
+            <p class="text-xl mb-8 opacity-90">
+                Join thousands of satisfied customers who have made the switch to energy-efficient air source heat pumps
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="bg-white text-bell-green hover:bg-gray-100 px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300 transform hover:scale-105">
+                    Get in touch with us today
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-16">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-white">SOCIAL</h3>
+                    <p class="text-white mb-4">Follow us on social media!</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-white hover:text-bell-yellow transition-colors">
+                            <i class="fab fa-facebook text-2xl"></i>
+                        </a>
+                        <a href="#" class="text-white hover:text-bell-yellow transition-colors">
+                            <i class="fab fa-twitter text-2xl"></i>
+                        </a>
+                        <a href="#" class="text-white hover:text-bell-yellow transition-colors">
+                            <i class="fab fa-instagram text-2xl"></i>
+                        </a>
+                        <a href="#" class="text-white hover:text-bell-yellow transition-colors">
+                            <i class="fas fa-envelope text-2xl"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-white">NAVIGATION</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#home" class="text-white hover:text-bell-yellow transition-colors">Home</a></li>
+                        <li><a href="#" class="text-white hover:text-bell-yellow transition-colors">Air Source Heat Pumps</a></li>
+                        <li><a href="#about" class="text-white hover:text-bell-yellow transition-colors">About Us</a></li>
+                        <li><a href="#services" class="text-white hover:text-bell-yellow transition-colors">Services</a></li>
+                        <li><a href="#" class="text-white hover:text-bell-yellow transition-colors">Charities</a></li>
+                        <li><a href="#" class="text-white hover:text-bell-yellow transition-colors">Customer Services</a></li>
+                        <li><a href="#testimonials" class="text-white hover:text-bell-yellow transition-colors">Testimonials</a></li>
+                        <li><a href="#contact" class="text-white hover:text-bell-yellow transition-colors">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-white">CONTACT INFO</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-phone text-bell-yellow"></i>
+                            <span class="text-white">01302 745500</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-clock text-bell-yellow"></i>
+                            <span class="text-white">08:00 - 17:00</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-map-marker-alt text-bell-yellow"></i>
+                            <span class="text-white">Doncaster, UK</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-white">Plumbing & Heating</h3>
+                    <div class="flex">
+                        <img src="https://bell-plumbing.co.uk/wp-content/uploads/2019/03/demo_product_image00001.jpg" alt="" class="rounded-lg">
+                    </div>
+                </div>
+            </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- Copyright Section -->
+    <section class="border-t border-gray-800 bg-black">
+        <div class="w-full py-8 text-center">
+            <p class="text-white text-sm">Copyright 2025 © Bell Plumbing & Heating Ltd. All rights reserved.</p>
+        </div>
+    </section>
+
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobileMenu" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden">
+        <div class="fixed inset-y-0 right-0 max-w-xs w-full bg-white shadow-xl">
+            <div class="flex items-center justify-between p-6 border-b">
+                <h3 class="text-lg font-semibold">Menu</h3>
+                <button id="closeMenu" class="text-gray-500 hover:text-gray-700">
+                    <i class="fas fa-times text-xl"></i>
+                </button>
+            </div>
+            <nav class="p-6">
+                <ul class="space-y-4">
+                    <li><a href="#home" class="block text-gray-700 hover:text-bell-green font-medium">HOME</a></li>
+                    <li><a href="#" class="block text-gray-700 hover:text-bell-green font-medium">AIR SOURCE HEAT PUMPS</a></li>
+                    <li><a href="#about" class="block text-gray-700 hover:text-bell-green font-medium">ABOUT US</a></li>
+                    <li><a href="#services" class="block text-gray-700 hover:text-bell-green font-medium">SERVICES</a></li>
+                    <li><a href="#" class="block text-gray-700 hover:text-bell-green font-medium">CHARITIES</a></li>
+                    <li><a href="#" class="block text-gray-700 hover:text-bell-green font-medium">CUSTOMER SERVICES</a></li>
+                    <li><a href="#testimonials" class="block text-gray-700 hover:text-bell-green font-medium">TESTIMONIALS</a></li>
+                    <li><a href="#contact" class="block text-gray-700 hover:text-bell-green font-medium">CONTACT US</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <script>
+        // Mobile menu functionality
+        const mobileMenuButton = document.querySelector('button.lg\\:hidden');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const closeMenu = document.getElementById('closeMenu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.remove('hidden');
+        });
+
+        closeMenu.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add scroll effect to navigation
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('bg-black/95', 'backdrop-blur-sm');
+            } else {
+                nav.classList.remove('bg-black/95', 'backdrop-blur-sm');
+            }
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all sections
+        document.querySelectorAll('section').forEach(section => {
+            observer.observe(section);
+        });
+
+        // Prevent right-click context menu
+        document.addEventListener('contextmenu', function(e) {
+            e.preventDefault();
+            return false;
+        });
+
+        // Prevent keyboard shortcuts for context menu
+        document.addEventListener('keydown', function(e) {
+            // Prevent F12 key
+            if (e.key === 'F12') {
+                e.preventDefault();
+                return false;
+            }
+            
+            // Prevent Ctrl+Shift+I (Developer Tools)
+            if (e.ctrlKey && e.shiftKey && e.key === 'I') {
+                e.preventDefault();
+                return false;
+            }
+            
+            // Prevent Ctrl+Shift+J (Console)
+            if (e.ctrlKey && e.shiftKey && e.key === 'J') {
+                e.preventDefault();
+                return false;
+            }
+            
+            // Prevent Ctrl+U (View Source)
+            if (e.ctrlKey && e.key === 'u') {
+                e.preventDefault();
+                return false;
+            }
+        });
+    </script>
+
+    <!-- jQuery and Slick Carousel -->
+    <script type="text/javascript" src="//code.jquery.com/jquery-1.11.0.min.js"></script>
+    <script type="text/javascript" src="//code.jquery.com/jquery-migrate-1.2.1.min.js"></script>
+    <script type="text/javascript" src="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    
+    <script>
+        $(document).ready(function(){
+            $('.testimonials-carousel').slick({
+                dots: false,
+                infinite: true,
+                speed: 500,
+                slidesToShow: 3,
+                slidesToScroll: 1,
+                autoplay: true,
+                autoplaySpeed: 5000,
+                arrows: true,
+                centerMode: true,
+                centerPadding: '0px',
+                prevArrow: '<button type="button" class="slick-prev"><i class="fas fa-chevron-left"></i></button>',
+                nextArrow: '<button type="button" class="slick-next"><i class="fas fa-chevron-right"></i></button>',
+                responsive: [
+                    {
+                        breakpoint: 1024,
+                        settings: {
+                            slidesToShow: 2,
+                            slidesToScroll: 1,
+                            centerMode: true,
+                            centerPadding: '0px'
+                        }
+                    },
+                    {
+                        breakpoint: 768,
+                        settings: {
+                            slidesToShow: 1,
+                            slidesToScroll: 1,
+                            centerMode: true,
+                            centerPadding: '0px'
+                        }
+                    }
+                ]
+            });
+        });
+    </script>
+
+    <style>
+        
+        .animate-fade-in {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Slick Carousel Custom Styles */
+        .testimonials-carousel {
+            margin: 0;
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .testimonial-slide {
+            padding: 0 15px;
+            height: auto;
+        }
+        
+        .testimonials-carousel .slick-list {
+            overflow: hidden;
+        }
+        
+        .testimonials-carousel .slick-track {
+            display: flex;
+            align-items: stretch;
+        }
+
+        .testimonials-carousel .slick-prev,
+        .testimonials-carousel .slick-next {
+            width: 60px;
+            height: 60px;
+            background: #64a333;
+            border-radius: 50%;
+            box-shadow: 0 6px 20px rgba(100, 163, 51, 0.3);
+            z-index: 10;
+            color: white;
+            font-size: 24px;
+            transition: all 0.3s ease;
+        }
+        .slick-arrow:before {
+            content: '';
+        }
+        .testimonials-carousel .slick-prev:hover,
+        .testimonials-carousel .slick-next:hover {
+            background: #4a7a26;
+            transform: scale(1.1);
+            box-shadow: 0 8px 25px rgba(100, 163, 51, 0.4);
+        }
+
+        .testimonials-carousel .slick-prev {
+            left: 30px;
+        }
+
+        .testimonials-carousel .slick-next {
+            right: 30px;
+        }
+
+        .testimonials-carousel .slick-prev i,
+        .testimonials-carousel .slick-next i {
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            .testimonials-carousel .slick-prev {
+                left: -15px;
+            }
+            
+            .testimonials-carousel .slick-next {
+                right: -15px;
+            }
+        }
+        
+        /* Brand Color Overrides */
+        .bg-bell-green {
+            background-color: #64a333 !important;
+        }
+        
+        .text-bell-green {
+            color: #64a333 !important;
+        }
+        
+        .bg-bell-yellow {
+            background-color: #ffef04 !important;
+        }
+        
+        .text-bell-yellow {
+            color: #ffef04 !important;
+        }
+        
+        .hover\:bg-green-700:hover {
+            background-color: #4a7a26 !important;
+        }
+        
+        .hover\:bg-green-800:hover {
+            background-color: #3d5f1e !important;
+        }
+    </style>
+</body>
+</html>
+
